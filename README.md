@@ -1,10 +1,9 @@
 # Bug Bounty Report — OWASP NodeGoat (Cybersecurity Study Jam)
 
 * **Nama Peserta:** Farhan Hidayah
-* **NIM:** 240102029
-* **Komunitas:** GDG on Campus Universitas Widyatama — Cybersecurity Track
+* **Email Terdaftar:** farhidayah19@gmail.com
 * **Target Pengujian:** OWASP NodeGoat (`http://localhost:4000` — Local Environment)
-* **Metodologi:** OWASP Top 10 (2021)
+* **Tanggal Pengujian:** 13-12-2026
 
 ---
 
